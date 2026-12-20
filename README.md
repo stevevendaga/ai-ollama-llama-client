@@ -1,4 +1,4 @@
-# Local Llama inference with Python
+# Local AI inference with Llama and Python
 
 A short notebook checks the Ollama service and sends a chat request through the OpenAI Python client.
 
